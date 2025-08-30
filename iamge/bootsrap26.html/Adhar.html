@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Aadhaar Card Generator</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f4f4f4;
+      text-align: center;
+    }
+    form {
+      width: 500px;
+      margin: 20px auto;
+      padding: 15px;
+      background: white;
+      border-radius: 10px;
+      box-shadow: 0 0 10px gray;
+    }
+    form input, form select, form textarea {
+      width: 90%;
+      padding: 8px;
+      margin: 6px 0;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+    }
+    .card {
+      width: 500px;
+      height: 300px;
+      border: 2px solid black;
+      margin: 20px auto;
+      border-radius: 10px;
+      background: white;
+      position: relative;
+      box-shadow: 0 0 10px gray;
+    }
+    .top-strip {
+      height: 30px;
+      background: linear-gradient(to right, orange, white, green);
+      border-radius: 10px 10px 0 0;
+    }
+    .logo {
+      position: absolute;
+      top: 40px;
+      left: 20px;
+      width: 50px;
+    }
+    .photo {
+      width: 100px;
+      height: 120px;
+      border: 1px solid black;
+      position: absolute;
+      top: 80px;
+      left: 20px;
+      object-fit: cover;
+    }
+    .details {
+      position: absolute;
+      top: 80px;
+      left: 140px;
+      text-align: left;
+    }
+    .details p {
+      margin: 5px 0;
+      font-size: 14px;
+    }
+    .aadhaar-no {
+      position: absolute;
+      bottom: 40px;
+      left: 150px;
+      font-size: 22px;
+      font-weight: bold;
+      letter-spacing: 2px;
+    }
+    .slogan {
+      position: absolute;
+      bottom: 5px;
+      width: 100%;
+      text-align: center;
+      font-weight: bold;
+      border-top: 2px solid red;
+      padding-top: 5px;
+      color: red;
+    }
+    .qr {
+      position: absolute;
+      right: 20px;
+      top: 100px;
+      width: 100px;
+      height: 100px;
+      border: 1px solid gray;
+      background: lightgray;
+    }
+  </style>
+</head>
+<body>
+
+  <h2>Fill Aadhaar Details</h2>
+  <form id="aadhaarForm">
+    <input type="text" id="name" placeholder="Full Name" required>
+    <input type="date" id="dob" required>
+    <select id="gender" required>
+      <option value="">Select Gender</option>
+      <option>Male</option>
+      <option>Female</option>
+      <option>Other</option>
+    </select>
+    <input type="text" id="aadhaar" placeholder="Aadhaar Number" maxlength="12" required>
+    <textarea id="address" placeholder="Address" required></textarea>
+    <input type="file" id="photoInput" accept="image/*">
+    <button type="button" onclick="generateCard()">Generate Aadhaar</button>
+  </form>
+
+  <h2>Generated Aadhaar Card</h2>
+  <div class="card">
+    <div class="top-strip"></div>
+    <img src="https://upload.wikimedia.org/wikipedia/commons/2/2e/Emblem_of_India.svg" class="logo">
+    <img id="cardPhoto" src="https://via.placeholder.com/100x120" class="photo">
+
+    <div class="details">
+      <p>नाम / Name: <b id="cardName">---</b></p>
+      <p>जन्म तारीख / DOB: <b id="cardDob">---</b></p>
+      <p>लिंग / Gender: <b id="cardGender">---</b></p>
+      <p>पता / Address: <b id="cardAddress">---</b></p>
+    </div>
+
+    <div class="qr">QR</div>
+    <div class="aadhaar-no" id="cardAadhaar">0000 0000 0000</div>
+    <div class="slogan">आधार - आदमी का अधिकार</div>
+  </div>
+
+  <script>
+    function generateCard() {
+      document.getElementById("cardName").innerText = document.getElementById("name").value;
+      document.getElementById("cardDob").innerText = document.getElementById("dob").value;
+      document.getElementById("cardGender").innerText = document.getElementById("gender").value;
+      document.getElementById("cardAadhaar").innerText = document.getElementById("aadhaar").value.replace(/(.{4})/g,"$1 ");
+      document.getElementById("cardAddress").innerText = document.getElementById("address").value;
+
+      // Photo Upload
+      const photoInput = document.getElementById("photoInput").files[0];
+      if (photoInput) {
+        const reader = new FileReader();
+        reader.onload = function(e) {
+          document.getElementById("cardPhoto").src = e.target.result;
+        }
+        reader.readAsDataURL(photoInput);
+      }
+    }
+  </script>
+
+</body>
+</html>

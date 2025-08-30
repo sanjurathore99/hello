@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Business Website</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+  <style>
+    body { font-family: Arial, sans-serif; }
+    .hero {
+      background: url('https://via.placeholder.com/1920x400') no-repeat center center/cover;
+      color: white;
+      padding: 100px 20px;
+      text-align: center;
+    }
+    .hero h1 { font-size: 2.5rem; font-weight: bold; }
+    .services i {
+      font-size: 40px;
+      color: #0d6efd;
+      margin-bottom: 15px;
+    }
+    .portfolio img {
+      width: 100%;
+      border-radius: 8px;
+    }
+    .testimonials {
+      background: #f8f9fa;
+      padding: 40px 20px;
+      text-align: center;
+      font-style: italic;
+    }
+    .footer {
+      background: #1f2c3a;
+      color: white;
+      padding: 30px 20px;
+    }
+    .footer a { color: #0d6efd; text-decoration: none; }
+    .footer input {
+      max-width: 250px;
+      border-radius: 20px;
+      padding: 5px 10px;
+    }
+  </style>
+</head>
+<body>
+<div class="container-fluide">
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-light bg-info sticky-top shadow-sm">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="#">JAWAHAR NAVODAYA VIDHYALAYA INDIA</a>
+    <!-- Donate Now Button Start -->
+<div style="text-align:center; background:#fbfbfb; padding:15px;">
+  <a href="donate.html" style="background:#bef8fa; color:#000; padding:10px 20px; 
+  text-decoration:none; font-weight:bold; border-radius:5px;">
+    Donate Now
+
+    
+  </a>
+</div>
+<!-- Donate Now Button End -->
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+        <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+        
+        <li class="nav-item"><a class="nav-link" href="about.html">About us</a></li>
+        <li class="nav-item"><a class="nav-link" href="donate.html">Donate</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">Registernow</a></li>
+      </ul>
+      <form class="d-flex ms-3">
+        <input class="form-control form-control-sm" type="search" placeholder="Search">
+        <button class="btn btn-primary btn-sm ms-1" type="submit"><i class="fa fa-search"></i></button>
+      </form>
+    </div>
+  </div>
+</nav>
+
+<!-- Hero Section -->
+
+<!-- Image Slider -->
+<div id="mainCarousel" class="carousel slide" data-bs-ride="carousel">
+  <div class="carousel-indicators">
+    <button type="button" data-bs-target="#mainCarousel" data-bs-slide-to="0" class="active"></button>
+    <button type="button" data-bs-target="#mainCarousel" data-bs-slide-to="1"></button>
+    <button type="button" data-bs-target="#mainCarousel" data-bs-slide-to="2"></button>
+  </div>
+
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <img src="https://cbseitms.rcil.gov.in/nvs/assets/images/banner/banner.jpg" height="450" class="d-block w-100" alt="First Slide">
+      <div class="carousel-caption d-none d-md-block">
+        <h5>Mind For Excellence</h5>
+        <p>We Start one Step for your  success.</p>
+      </div>
+    </div>
+    <div class="carousel-item">
+      <img src="https://recruitmentofficer.in/wp-content/uploads/2024/07/Jawahar-Navodaya-Vidyalaya-Admission-.webp" height="450" class="d-block w-100" alt="Second Slide">
+      <div class="carousel-caption d-none d-md-block">
+        <h5>Better Communication for Better Future</h5>
+        <p></p>
+      </div>
+    </div>
+    <div class="carousel-item">
+      <img src="https://cgstaffportal.in/wp-content/uploads/2020/05/Jawahar_Navodaya_Vidyalaya_schools_in_india-1024x272.jpg" height="450" class="d-block w-100" alt="Third Slide">
+      <div class="carousel-caption d-none d-md-block">
+        <h5>Impproving  Holistic growth</h5>
+        <p>Nurturing  Young Talent -- Education, Sports And  Values</p>
+      </div>
+    </div>
+  </div>
+
+  <button class="carousel-control-prev" type="button" data-bs-target="#mainCarousel" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon"></span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#mainCarousel" data-bs-slide="next">
+    <span class="carousel-control-next-icon"></span>
+  </button>
+</div>
+
+
+<!-- Services Section -->
+<section class="services py-5 text-center">
+  <div class="container">
+    <h2 class="mb-4 text-primary">OUR SERVICES</h2>
+    <div class="row g-4">
+      <div class="col-md-3"><i class="fa fa-laptop"></i><h5>Education Builders</h5><p>NVS runs Jawahar Navodaya Vidyalayas with CBSE curriculum, free of cost.</p></div>
+      <div class="col-md-3"><i class="fa fa-search"></i><h5>Skillup</h5><p>To give modern, value-based education to rural students.</p></div>
+      <div class="col-md-3"><i class="fa fa-shopping-cart"></i><h5>Online Regitration Available</h5><p>Welcome to NVS – Quality education, free hostel, rural talent.</p></div>
+      <div class="col-md-3"><i class="fa fa-thumbs-up"></i><h5>Sports and Skill</h5><p>Free, modern education for students from rural areas.</p></div>
+    </div>
+  </div>
+</section>
+
+
+
+
+
+
+
+<!-- Bootstrap Icons -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+
+<!-- Portfolio Section -->
+<section class="portfolio py-5 bg-dark text-white">
+  <div class="container text-center">gi
+    <h2 class="mb-4">Our System  Awesome</h2>
+    <div class="row g-4">
+      <div class="col-md-4"><img src="https://studybizz.com/education/wp-content/uploads/2023/01/navodaya.png"  height="300" width="300" alt="Portfolio 1"><p class="mt-2">portal1 for Apply </p></div>
+      <div class="col-md-4"><img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhAj59yT-gNY2GoRpOUP6l0_8bvZLAPX7R_fBJcSFV7-gT_t0OxrRQQHdg6nf-nHZBRUT2u9NSjRkvEF88-SAacX2v4LwXkX_NwQJ-DBPi4SXktE5vd0ZCdNawv5-gFNh7WXczXZuZ2jl66jsi0rMaLjjljgd7UOQoWWErTvAJdWSx6GPiBEii86N1gNYI/s710/JNV%20Navodaya%20Entrance%20Notification%202024%20Jawahar%20Navodaya%20Vidyalaya%20Selection%20Test%20-%202024.jpg" height="300" width="300"    alt="Portfolio 2"><p class="mt-2">Portal2</p></div>
+      <div class="col-md-4"><img src="https://www.edustoke.com/assets/uploads-new/758012e6-c9b8-45a4-a93f-26d6ec943103.jpg" height="300" width="300" alt="Portfolio 3"><p class="mt-2">Portal3</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- What We Offer -->
+<!-- WHAT WE OFFER Section -->
+<section class="py-5 text-center bg-light">
+  <div class="container">
+    <h2 class="text-primary mb-3">WHAT WE OFFER</h2>
+    <p class="mb-5">
+      
+    </p>
+    <div class="row g-4">
+      <div class="col-md-3">
+        <h5 class="text-primary">Good Communication</h5>
+        <p>To give modern, value-based education to rural students.</p>
+        <a href="#" class="btn btn-primary btn-sm">Details</a>
+      </div>
+      <div class="col-md-3">
+        <h5 class="text-primary">students for better future</h5>
+        <p>Free, modern education for students from rural areas.</p>
+        <a href="#" class="btn btn-primary btn-sm">Details</a>
+      </div>
+      <div class="col-md-3">
+        <h5 class="text-primary">Online Portals</h5>
+        <p>Free, modern education for students from rural areas.</p>
+        <a href="#" class="btn btn-primary btn-sm">Details</a>
+      </div>
+      <div class="col-md-3">
+        <h5 class="text-primary">Social Growth</h5>
+        <p>To give modern, value-based education to rural students.</p>
+        <a href="#" class="btn btn-primary btn-sm">Details</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS Section -->
+<section class="py-5 text-center">
+  <div class="container">
+    <h2 class="text-primary mb-3">TESTIMONIALS</h2>
+    <p class="lead fst-italic mb-4">
+      Hope for All helped me get an education and a safe home. I’m forever grateful for their support
+    </p>
+    <p class="fw-bold text-muted">Sanju's / CEO of Company</p>
+    <div class="d-flex justify-content-center gap-4 mt-4">
+      <img src="https://i.ytimg.com/vi/Daz35Dra5FI/maxresdefault.jpg" height="80" width="80" class="rounded-circle border" alt="Client 1">
+      <img src="https://www.pagalguy.com/wp-content/uploads/2020/01/Jawahar-Navodaya-Vidyalaya-1.png" class="rounded-circle border" height="80" width="80" alt="Client 2">
+      <img src="https://studybizz.com/education/wp-content/uploads/2023/01/navodaya.png" height="80" width="80" class="rounded-circle border" alt="Client 3">
+    </div>
+  </div>
+</section>
+
+<!-- Testimonials -->
+<section class="testimonials">
+  <div class="container">
+    <p>At Hope for All, we believe every individual deserves dignity and opportunity. With education, healthcare, and shelter, we’ve transformed thousands of lives with hope for a better future.</p>
+    <strong>- Anil's, CEO of Company</strong>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="footer">
+  <div class="container">
+    <div class="row">
+      <!-- Blog Feeds -->
+      <div class="col-md-3">
+        <h5>BLOG FEEDS</h5>
+        <ul class="list-unstyled">
+          <li><a href="#">Check out the great themes</a></li>
+          <li><a href="#">Latest project updates</a></li>
+          <li><a href="#">Innovative solutions for you</a></li>
+        </ul>
+      </div>
+      <!-- Newsletter -->
+      <div class="col-md-3">
+        <h5>NEWSLETTER</h5>
+        <p>Subscribe to get the latest updates.</p>
+        <input type="email" placeholder="Your Email">
+        <button class="btn btn-primary btn-sm mt-2">Sign Up</button>
+      </div>
+      <!-- Recent Projects -->
+      <div class="col-md-3">
+        <h5>RECENT PROJECTS</h5>
+        <p>• Startup Business Card</p>
+        <p>• Creative Mobile App</p>
+        <p>• Website Redesign</p>
+      </div>
+      <!-- Contact -->
+      <div class="col-md-3">
+        <h5>CONTACT</h5>
+        <p><i class="fa fa-phone"></i> +1-800-000-000</p>
+        <p><i class="fa fa-envelope"></i> info@yourmail.com</p>
+        <p><i class="fa fa-map-marker-alt"></i> 123 Business Street, NY</p>
+      </div>
+    </div>
+
+
+    <div class="row">
+      <div class="col-sm-12">
+
+        <script>
+              $(function(){
+                $('[data-toggle="popover"]').popover()
+              })
+              </script>
+
+
+            <button type="button" class="btn btn-secondary" data-container="body" data-toggle="popover" data-toggle="popover" data-placement="right" data-content="Vivamus sagittis lacus vel augue laoreet rutrum faucibus.">
+  Popover on right
+</button>
+
+       
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
+

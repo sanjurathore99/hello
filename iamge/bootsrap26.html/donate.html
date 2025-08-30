@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Donate Now</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f5f5f5;
+      color: #333;
+    }
+    header {
+      background:  #747474;
+      color: white;
+      text-align: center;
+      padding: 20px;
+    }
+    header h1 {
+      margin: 0;
+    }
+    .donate-section {
+      max-width: 700px;
+      margin: 40px auto;
+      background: white;
+      padding: 30px;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+    .donate-section h2 {
+      text-align: center;
+      color: #707070;
+      margin-bottom: 20px;
+    }
+    .donate-section p {
+      text-align: center;
+      margin-bottom: 20px;
+      font-size: 1.1rem;
+      line-height: 1.6;
+    }
+    form {
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+    }
+    label {
+      font-weight: bold;
+      margin-bottom: 5px;
+    }
+    input, select {
+      padding: 10px;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      font-size: 1rem;
+    }
+    button {
+      background: #5a5a5a;
+      color: white;
+      padding: 12px;
+      font-size: 1.1rem;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+    button:hover {
+      background:  #0077b6;
+    }
+    .upi-box {
+      margin-top: 25px;
+      padding: 15px;
+      border: 2px dashed ; #0077b6
+      border-radius: 10px;
+      text-align: center;
+      background: #fff5f5;
+    }
+    footer {
+      background:  #626262;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Donate Now</h1>
+  </header>
+
+  <section class="donate-section">
+    <h2>Your Small Help Makes a Big Difference</h2>
+    <p>Support our mission by donating. Every contribution goes towards providing education, healthcare, and food for those in need.</p>
+
+    <form>
+      <label for="name">Full Name</label>
+      <input type="text" id="name" placeholder="Enter your name" required>
+
+      <label for="email">Email Address</label>
+      <input type="email" id="email" placeholder="Enter your email" required>
+
+      <label for="amount">Donation Amount (INR)</label>
+      <input type="number" id="amount" placeholder="Enter amount" required>
+
+      <label for="method">Payment Method</label>
+      <select id="method" required>
+        <option value="">-- Select Method --</option>
+        <option>UPI</option>
+        <option>Credit/Debit Card</option>
+        <option>Net Banking</option>
+      </select>
+
+      <button type="submit">Donate Now</button>
+    </form>
+
+    <div class="upi-box">
+      <h3>Donate via UPI</h3>
+      <p><b>UPI ID:</b> yourngo@upi</p>
+      <p>Scan the QR code below to donate instantly:</p>
+      <img src="https://png.pngtree.com/png-clipart/20220729/original/pngtree-qr-code-png-image_8438558.png" height="200" width="200" alt="UPI QR Code">
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Your NGO Name. All Rights Reserved.</p>
+  </footer>
+
+</body>
+</html>

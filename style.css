@@ -1,0 +1,162 @@
+*{
+            margin: 0px;
+            padding: 0px;
+        }
+        .header{
+            height: 70px;
+            width: 100%;
+            background-color: black;
+            display: flex;
+            align-items: center;
+            justify-content: space-around;
+            box-shadow: 0px 5px 50px 0px rgb(254, 156, 156);
+        }
+        .logo-outer{
+            height: 100%;
+            width: 20%;
+            
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .logo-outer img{
+            height: 100%;
+            width: 100%;
+        }
+        .menubar{
+            height: 100%;
+            width: 70%;
+            
+        }
+
+        .menubar ul{
+            list-style: none;
+            display: flex;
+            justify-content: space-around;
+            padding-top: 7px;   
+            font-size: 25px;
+            
+
+        }
+
+        .menubar ul li{
+            
+            padding: 14px;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: .2s;
+        }
+        .menubar ul li:hover{
+            background-color: palevioletred;
+        }
+
+        .menubar ul li a{
+            color: white;
+            text-decoration:none ;
+        }
+        .icon{
+            height: 100%;
+            width: 20%;
+            
+            display: flex;
+            align-items: center;
+
+        
+        }
+        .icon img{
+            height: 70%;
+            border-radius: 50%;
+            width: 50px;
+            padding: 12px;
+
+
+
+        }
+          /* mediaquery tab view */
+
+
+          @media(max-width:768px){
+            .logo-outer img{
+                height: 50%;
+            }
+            .menubar ul li a{
+                font-size: 20px;
+            }
+            .icon img{
+                height: 20px;
+            }
+          }
+
+          @media(max-width:425px){
+            .menubar{
+                display: none;
+            }
+            .logo-outer img{
+                height: 30px;
+
+            }
+          }
+
+          @media(max-width:325px){
+            .menubar{
+                display: none;
+            }
+          }
+
+ /* hero section styl;ing */
+
+/* Hero section */
+ .hero-outer {
+      height: 400px;
+      width: 100%;
+      background-color: aquamarine;
+      display: flex;              /* Side by side */
+    }
+
+    .profile-outer {
+      height: 100%;
+      width: 50%;
+      background-color: red;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .profile {
+      height: 300px;
+      width: 300px;              /* same height & width for perfect circle */
+      border-radius: 50%;
+      overflow: hidden;          /* image ko circle ke andar crop karega */
+      background-color: white;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .profile img {
+      height: 100%;
+      width: 100%;
+      object-fit: cover;         /* image ko crop karke fill karega */
+    }
+
+    .heading-outer {
+      height: 100%;
+      width: 50%;
+      background-color: yellow;
+      display: flex;
+      flex-direction: column;    /* h1 upar, text neeche */
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      box-sizing: border-box;
+    }
+
+    .heading-outer h1 {
+      margin-bottom: 15px;
+    }
+
+   
+
+            
+          
+    

@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Business Website</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+  <style>
+    body { font-family: Arial, sans-serif; }
+    .hero {
+      background: url('https://via.placeholder.com/1920x400') no-repeat center center/cover;
+      color: white;
+      padding: 100px 20px;
+      text-align: center;
+    }
+    .hero h1 { font-size: 2.5rem; font-weight: bold; }
+    .services i {
+      font-size: 40px;
+      color: #0d6efd;
+      margin-bottom: 15px;
+    }
+    .portfolio img {
+      width: 100%;
+      border-radius: 8px;
+    }
+    .testimonials {
+      background: #f8f9fa;
+      padding: 40px 20px;
+      text-align: center;
+      font-style: italic;
+    }
+    .footer {
+      background: #1f2c3a;
+      color: white;
+      padding: 30px 20px;
+    }
+    .footer a { color: #0d6efd; text-decoration: none; }
+    .footer input {
+      max-width: 250px;
+      border-radius: 20px;
+      padding: 5px 10px;
+    }
+  </style>
+</head>
+<body>
+<div class="container-fluide">
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-light bg-info sticky-top shadow-sm">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="#">NGO</a>
+    <!-- Donate Now Button Start -->
+<div style="text-align:center; background:#0077b6; padding:15px;">
+  <a href="donate.html" style="background:#ffcc00; color:#000; padding:10px 20px; 
+  text-decoration:none; font-weight:bold; border-radius:5px;">
+    Donate Now
+
+    
+  </a>
+</div>
+<!-- Donate Now Button End -->
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+        <li class="nav-item"><a class="nav-link active" href="bootstrap27.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">Portfolio</a></li>
+        <li class="nav-item"><a class="nav-link" href="about.html">About us</a></li>
+        <li class="nav-item"><a class="nav-link" href="donate.html">Donate</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">Blog</a></li>
+      </ul>
+      <form class="d-flex ms-3">
+        <input class="form-control form-control-sm" type="search" placeholder="Search">
+        <button class="btn btn-primary btn-sm ms-1" type="submit"><i class="fa fa-search"></i></button>
+      </form>
+    </div>
+  </div>
+</nav>
+
+<!-- Hero Section -->
+
+<!-- Image Slider -->
+<div id="mainCarousel" class="carousel slide" data-bs-ride="carousel">
+  <div class="carousel-indicators">
+    <button type="button" data-bs-target="#mainCarousel" data-bs-slide-to="0" class="active"></button>
+    <button type="button" data-bs-target="#mainCarousel" data-bs-slide-to="1"></button>
+    <button type="button" data-bs-target="#mainCarousel" data-bs-slide-to="2"></button>
+  </div>
+
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <img src="https://www.slideegg.com/image/catalog/64600-ai-ppt-background.png" height="450" class="d-block w-100" alt="First Slide">
+      <div class="carousel-caption d-none d-md-block">
+        <h5>Creative Web Designs</h5>
+        <p>We craft modern websites for your business success.</p>
+      </div>
+    </div>
+    <div class="carousel-item">
+      <img src="https://www.pistoiaalliance.org/wp-content/uploads/2024/07/Pistoia-Alliance_Website-Slider_ai-valuation.jpg" height="450" class="d-block w-100" alt="Second Slide">
+      <div class="carousel-caption d-none d-md-block">
+        <h5>SEO Optimization</h5>
+        <p>Boost your visibility with effective SEO solutions.</p>
+      </div>
+    </div>
+    <div class="carousel-item">
+      <img src="https://clarion.ai/wp-content/uploads/2024/10/Clarion-Home-Slider.jpeg" height="450" class="d-block w-100" alt="Third Slide">
+      <div class="carousel-caption d-none d-md-block">
+        <h5>E-commerce Solutions</h5>
+        <p>Grow your business with scalable online shops.</p>
+      </div>
+    </div>
+  </div>
+
+  <button class="carousel-control-prev" type="button" data-bs-target="#mainCarousel" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon"></span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#mainCarousel" data-bs-slide="next">
+    <span class="carousel-control-next-icon"></span>
+  </button>
+</div>
+
+
+<!-- Services Section -->
+<section class="services py-5 text-center">
+  <div class="container">
+    <h2 class="mb-4 text-primary">OUR SERVICES</h2>
+    <div class="row g-4">
+      <div class="col-md-3"><i class="fa fa-laptop"></i><h5>Web Design</h5><p>Creative and modern web design solutions.</p></div>
+      <div class="col-md-3"><i class="fa fa-search"></i><h5>Search Optimization</h5><p>Boost your SEO rankings effectively.</p></div>
+      <div class="col-md-3"><i class="fa fa-shopping-cart"></i><h5>Online Shop</h5><p>Build scalable e-commerce platforms.</p></div>
+      <div class="col-md-3"><i class="fa fa-thumbs-up"></i><h5>Social Media</h5><p>Grow your brand with social campaigns.</p></div>
+    </div>
+  </div>
+</section>
+
+
+
+
+<!------Skill-------->
+
+
+
+<!-- ===== SKILLS SECTION ===== -->
+<section id="skills" class="py-5 bg-light">
+  <div class="container">
+    <h2 class="text-center mb-5 fw-bold">My <span class="text-primary">Skills</span></h2>
+    <div class="row text-center g-4">
+
+      <!-- Skill 1 -->
+      <div class="col-6 col-md-4 col-lg-3">
+        <div class="card shadow-sm border-0 p-3 h-100">
+          <div class="card-body">
+            <i class="bi bi-code-slash fs-1 text-primary mb-3"></i>
+            <h5 class="fw-bold">HTML & CSS</h5>
+            <p class="small text-muted">Building responsive and modern layouts for web projects.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Skill 2 -->
+      <div class="col-6 col-md-4 col-lg-3">
+        <div class="card shadow-sm border-0 p-3 h-100">
+          <div class="card-body">
+            <i class="bi bi-bootstrap fs-1 text-primary mb-3"></i>
+            <h5 class="fw-bold">Bootstrap</h5>
+            <p class="small text-muted">Creating mobile-first, responsive websites quickly and efficiently.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Skill 3 -->
+      <div class="col-6 col-md-4 col-lg-3">
+        <div class="card shadow-sm border-0 p-3 h-100">
+          <div class="card-body">
+            <i class="bi bi-filetype-js fs-1 text-primary mb-3"></i>
+            <h5 class="fw-bold">JavaScript</h5>
+            <p class="small text-muted">Adding interactivity and dynamic functionalities to websites.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Skill 4 -->
+      <div class="col-6 col-md-4 col-lg-3">
+        <div class="card shadow-sm border-0 p-3 h-100">
+          <div class="card-body">
+            <i class="bi bi-git fs-1 text-primary mb-3"></i>
+            <h5 class="fw-bold">Git & GitHub</h5>
+            <p class="small text-muted">Version control and collaboration on coding projects.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Skill 5 -->
+      <div class="col-6 col-md-4 col-lg-3">
+        <div class="card shadow-sm border-0 p-3 h-100">
+          <div class="card-body">
+            <i class="bi bi-filetype-java fs-1 text-primary mb-3"></i>
+            <h5 class="fw-bold">Java</h5>
+            <p class="small text-muted">Building scalable back-end systems and full-stack applications.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Skill 6 -->
+      <div class="col-6 col-md-4 col-lg-3">
+        <div class="card shadow-sm border-0 p-3 h-100">
+          <div class="card-body">
+            <i class="bi bi-database fs-1 text-primary mb-3"></i>
+            <h5 class="fw-bold">Database</h5>
+            <p class="small text-muted">Managing and querying MySQL and MongoDB databases.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Skill 7 -->
+      <div class="col-6 col-md-4 col-lg-3">
+        <div class="card shadow-sm border-0 p-3 h-100">
+          <div class="card-body">
+            <i class="bi bi-cloud fs-1 text-primary mb-3"></i>
+            <h5 class="fw-bold">Cloud Hosting</h5>
+            <p class="small text-muted">Deploying and managing applications on cloud platforms.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Skill 8 -->
+      <div class="col-6 col-md-4 col-lg-3">
+        <div class="card shadow-sm border-0 p-3 h-100">
+          <div class="card-body">
+            <i class="bi bi-lightbulb fs-1 text-primary mb-3"></i>
+            <h5 class="fw-bold">Problem Solving</h5>
+            <p class="small text-muted">Analytical and logical skills for tackling coding challenges.</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- Project -->
+
+
+<!-- ===== PROJECTS SECTION ===== -->
+<section id="projects" class="py-5">
+  <div class="container">
+    <h2 class="text-center mb-5 fw-bold">My <span class="text-primary">Projects</span></h2>
+    <div class="row g-4">
+
+      <!-- Project 1 -->
+      <div class="col-md-6 col-lg-4">
+        <div class="card shadow-sm border-0 h-100">
+          <img src="https://via.placeholder.com/400x250" class="card-img-top" alt="NGO Website Project">
+          <div class="card-body">
+            <h5 class="card-title fw-bold">NGO Website</h5>
+            <p class="card-text text-muted small">
+              Developed a responsive website for an NGO, featuring donation integration and volunteer registration forms.
+            </p>
+            <a href="#" class="btn btn-primary btn-sm">View Project</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Project 2 -->
+      <div class="col-md-6 col-lg-4">
+        <div class="card shadow-sm border-0 h-100">
+          <img src="https://via.placeholder.com/400x250" class="card-img-top" alt="E-commerce Store">
+          <div class="card-body">
+            <h5 class="card-title fw-bold">E-Commerce Store</h5>
+            <p class="card-text text-muted small">
+              Built a secure, mobile-friendly online store with payment gateway and product management features.
+            </p>
+            <a href="#" class="btn btn-primary btn-sm">View Project</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Project 3 -->
+      <div class="col-md-6 col-lg-4">
+        <div class="card shadow-sm border-0 h-100">
+          <img src="https://via.placeholder.com/400x250" class="card-img-top" alt="Portfolio Website">
+          <div class="card-body">
+            <h5 class="card-title fw-bold">Portfolio Website</h5>
+            <p class="card-text text-muted small">
+              Created a modern and SEO-friendly portfolio to showcase skills and projects effectively.
+            </p>
+            <a href="#" class="btn btn-primary btn-sm">View Project</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Project 4 -->
+      <div class="col-md-6 col-lg-4">
+        <div class="card shadow-sm border-0 h-100">
+          <img src="https://via.placeholder.com/400x250" class="card-img-top" alt="Blog Platform">
+          <div class="card-body">
+            <h5 class="card-title fw-bold">Blog Platform</h5>
+            <p class="card-text text-muted small">
+              Developed a CMS-based blog platform for easy content management and user interaction.
+            </p>
+            <a href="#" class="btn btn-primary btn-sm">View Project</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Project 5 -->
+      <div class="col-md-6 col-lg-4">
+        <div class="card shadow-sm border-0 h-100">
+          <img src="https://via.placeholder.com/400x250" class="card-img-top" alt="Social Campaign">
+          <div class="card-body">
+            <h5 class="card-title fw-bold">Social Awareness Campaign</h5>
+            <p class="card-text text-muted small">
+              Designed and promoted a digital campaign that reached over 10,000 people in just two weeks.
+            </p>
+            <a href="#" class="btn btn-primary btn-sm">View Project</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Project 6 -->
+      <div class="col-md-6 col-lg-4">
+        <div class="card shadow-sm border-0 h-100">
+          <img src="https://via.placeholder.com/400x250" class="card-img-top" alt="Learning Management System">
+          <div class="card-body">
+            <h5 class="card-title fw-bold">Learning Management System</h5>
+            <p class="card-text text-muted small">
+              Built an LMS platform with interactive learning modules, progress tracking, and admin dashboard.
+            </p>
+            <a href="#" class="btn btn-primary btn-sm">View Project</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- Bootstrap Icons -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+
+<!-- Portfolio Section -->
+<section class="portfolio py-5 bg-dark text-white">
+  <div class="container text-center">
+    <h2 class="mb-4">Our Portfolio Awesome</h2>
+    <div class="row g-4">
+      <div class="col-md-4"><img src="https://image.slidesdocs.com/responsive-images/background/artificial-intelligence-future-technology-illustration-powerpoint-background_78c699b78b__960_540.jpg" alt="Portfolio 1"><p class="mt-2">Project One</p></div>
+      <div class="col-md-4"><img src="https://www.slideegg.com/image/catalog/64600-ai-ppt-background.png" alt="Portfolio 2"><p class="mt-2">Project Two</p></div>
+      <div class="col-md-4"><img src="https://image.slidesdocs.com/responsive-images/background/artificial-intelligence-illustration-powerpoint-background_79ae91eb6b__960_540.jpg" alt="Portfolio 3"><p class="mt-2">Project Three</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- What We Offer -->
+<!-- WHAT WE OFFER Section -->
+<section class="py-5 text-center bg-light">
+  <div class="container">
+    <h2 class="text-primary mb-3">WHAT WE OFFER</h2>
+    <p class="mb-5">
+      Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut ultricies sagittis magna a commodo. 
+      Ut eget eros mauris, ut cursus urna. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices.
+    </p>
+    <div class="row g-4">
+      <div class="col-md-3">
+        <h5 class="text-primary">Web Design</h5>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut ultricies sagittis magna a commodo.</p>
+        <a href="#" class="btn btn-primary btn-sm">Details</a>
+      </div>
+      <div class="col-md-3">
+        <h5 class="text-primary">Search Optimization</h5>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut ultricies sagittis magna a commodo.</p>
+        <a href="#" class="btn btn-primary btn-sm">Details</a>
+      </div>
+      <div class="col-md-3">
+        <h5 class="text-primary">Online Shop</h5>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut ultricies sagittis magna a commodo.</p>
+        <a href="#" class="btn btn-primary btn-sm">Details</a>
+      </div>
+      <div class="col-md-3">
+        <h5 class="text-primary">Social Media</h5>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut ultricies sagittis magna a commodo.</p>
+        <a href="#" class="btn btn-primary btn-sm">Details</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS Section -->
+<section class="py-5 text-center">
+  <div class="container">
+    <h2 class="text-primary mb-3">TESTIMONIALS</h2>
+    <p class="lead fst-italic mb-4">
+      Hope for All helped me get an education and a safe home. I’m forever grateful for their support
+    </p>
+    <p class="fw-bold text-muted">Sanju's / CEO of Company</p>
+    <div class="d-flex justify-content-center gap-4 mt-4">
+      <img src="https://images.pexels.com/photos/874158/pexels-photo-874158.jpeg?auto=compress&cs=tinysrgb&dpr=1&w=500" height="80" width="80" class="rounded-circle border" alt="Client 1">
+      <img src="https://c4.wallpaperflare.com/wallpaper/266/817/134/men-face-beard-brown-eyes-wallpaper-thumb.jpg" class="rounded-circle border" height="80" width="80" alt="Client 2">
+      <img src="https://images.pexels.com/photos/2379005/pexels-photo-2379005.jpeg?auto=compress&cs=tinysrgb&dpr=1&w=500" height="80" width="80" class="rounded-circle border" alt="Client 3">
+    </div>
+  </div>
+</section>
+
+<!-- Testimonials -->
+<section class="testimonials">
+  <div class="container">
+    <p>At Hope for All, we believe every individual deserves dignity and opportunity. With education, healthcare, and shelter, we’ve transformed thousands of lives with hope for a better future.</p>
+    <strong>- Anil's, CEO of Company</strong>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="footer">
+  <div class="container">
+    <div class="row">
+      <!-- Blog Feeds -->
+      <div class="col-md-3">
+        <h5>BLOG FEEDS</h5>
+        <ul class="list-unstyled">
+          <li><a href="#">Check out the great themes</a></li>
+          <li><a href="#">Latest project updates</a></li>
+          <li><a href="#">Innovative solutions for you</a></li>
+        </ul>
+      </div>
+      <!-- Newsletter -->
+      <div class="col-md-3">
+        <h5>NEWSLETTER</h5>
+        <p>Subscribe to get the latest updates.</p>
+        <input type="email" placeholder="Your Email">
+        <button class="btn btn-primary btn-sm mt-2">Sign Up</button>
+      </div>
+      <!-- Recent Projects -->
+      <div class="col-md-3">
+        <h5>RECENT PROJECTS</h5>
+        <p>• Startup Business Card</p>
+        <p>• Creative Mobile App</p>
+        <p>• Website Redesign</p>
+      </div>
+      <!-- Contact -->
+      <div class="col-md-3">
+        <h5>CONTACT</h5>
+        <p><i class="fa fa-phone"></i> +1-800-000-000</p>
+        <p><i class="fa fa-envelope"></i> info@yourmail.com</p>
+        <p><i class="fa fa-map-marker-alt"></i> 123 Business Street, NY</p>
+      </div>
+    </div>
+
+
+    <div class="row">
+      <div class="col-sm-12">
+
+        <script>
+              $(function(){
+                $('[data-toggle="popover"]').popover()
+              })
+              </script>
+
+
+            <button type="button" class="btn btn-secondary" data-container="body" data-toggle="popover" data-toggle="popover" data-placement="right" data-content="Vivamus sagittis lacus vel augue laoreet rutrum faucibus.">
+  Popover on right
+</button>
+
+       
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
+
